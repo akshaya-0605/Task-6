@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+
+/* Main container */
+
+.container {
+    width: 100%;
+    max-width: 550px;
+}
+
+
+/* Contact box */
+
+.contact-box {
+    background: white;
+    padding: 35px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Heading */
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.intro {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+
+/* Form */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+/* Labels */
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+
+/* Inputs */
+
+input,
+textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+
+/* Input focus */
+
+input:focus,
+textarea:focus {
+    border-color: #333;
+}
+
+
+/* Error message */
+
+.error {
+    display: block;
+
+    color: red;
+
+    font-size: 14px;
+
+    margin-top: 5px;
+
+    min-height: 18px;
+}
+
+
+/* Submit button */
+
+button {
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #222;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background: #444;
+}
+
+
+/* Success message */
+
+.success {
+    text-align: center;
+
+    color: green;
+
+    font-weight: bold;
+
+    margin-top: 20px;
+}
+
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+
+    .contact-box {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}

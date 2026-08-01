@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="contact-box">
+
+            <h1>Contact Us</h1>
+
+            <p class="intro">
+                Have a question? Send us a message.
+            </p>
+
+
+            <form id="contactForm">
+
+                <!-- Name -->
+                <div class="form-group">
+
+                    <label for="name">
+                        Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                    >
+
+                    <small id="nameError"
+                           class="error">
+                    </small>
+
+                </div>
+
+
+                <!-- Email -->
+                <div class="form-group">
+
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        type="text"
+                        id="email"
+                        placeholder="Enter your email"
+                    >
+
+                    <small id="emailError"
+                           class="error">
+                    </small>
+
+                </div>
+
+
+                <!-- Message -->
+                <div class="form-group">
+
+                    <label for="message">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        rows="6"
+                        placeholder="Enter your message">
+                    </textarea>
+
+                    <small id="messageError"
+                           class="error">
+                    </small>
+
+                </div>
+
+
+                <!-- Submit -->
+                <button type="submit">
+                    Submit
+                </button>
+
+                <!-- Success message -->
+                <p id="successMessage"
+                   class="success">
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
